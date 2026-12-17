@@ -1,6 +1,6 @@
 # Denis Kudinov
 
-Backend engineer, tech lead. Java, Kotlin, Go. 7+ years in banks, an exchange and fintech.
+Tech lead, backend engineer. Java, Kotlin, Go. 7+ years in banks, an exchange and fintech.
 
 ## Projects
 
@@ -32,6 +32,12 @@ Backend engineer, tech lead. Java, Kotlin, Go. 7+ years in banks, an exchange an
 - Data: PostgreSQL, MongoDB, Redis, Elasticsearch.
 - Platform: Kubernetes, Docker, GitHub Actions, GitLab CI.
 - AI agents: MCP, Claude Code, Claude Agent SDK, RAG, spec-driven development.
+
+## About
+
+- Remote from Brazil, UTC-3.
+- Languages: Russian (native), English (B2).
+- Education: Tolyatti State University, Applied Mathematics and Computer Science.
 
 ## Contact
 
