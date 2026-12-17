@@ -6,6 +6,7 @@ Tech lead, backend engineer. Java, Kotlin, Go. 7+ years in banks, an exchange an
 
 - [duq](https://github.com/duq-ecosystem/duq): self-hosted personal AI assistant. Go, PostgreSQL, NATS JetStream.
 - [Cipher Sync](https://github.com/Danny-sth/vault-sync): Obsidian plugin and server, end-to-end encrypted sync of an Obsidian vault. Java 21, Spring Boot, TypeScript.
+- [Icon Atlas](https://github.com/Danny-sth/icon-atlas): Obsidian plugin in the official community directory, icons for files and folders from eight bundled packs, automatic by folder name and file type. TypeScript.
 
 ## Highlights
 
