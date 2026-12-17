@@ -10,7 +10,7 @@ Backend engineer, tech lead. Java, Kotlin, Go. 7+ years in banks, an exchange an
 ## Highlights
 
 - Tech lead of a team of six backend engineers on a Moscow Exchange (MOEX) project.
-- Production services at 10K+ RPS and 1M+ events a day, in products with 108M+ clients.
+- Production services at 10K RPS (Gazprombank) and 1M+ events a day (Sberbank, 108M+ clients).
 - OAuth 2.0 server on Spring WebFlux and Keycloak: 100K requests a day, responses under 15 ms.
 - Integration of banking services with a blockchain for digital financial assets: Kotlin, gRPC, SAGA.
 - Author of UniMock, a mocking tool for load testing over HTTP, SOAP, gRPC, WebSocket and five message brokers.
