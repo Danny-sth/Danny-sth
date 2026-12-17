@@ -1,19 +1,28 @@
 # Denis Kudinov
 
-Backend engineer, tech lead. Java, Kotlin, Go.
+Backend engineer, tech lead. Java, Kotlin, Go. 7+ years in banks, an exchange and fintech.
 
 ## Projects
 
-- [duq](https://github.com/duq-ecosystem/duq) — self-hosted personal AI assistant. Go, PostgreSQL, NATS JetStream.
-- [vault-sync](https://github.com/Danny-sth/vault-sync) — end-to-end encrypted sync of an Obsidian vault. Java 21, Spring Boot, TypeScript.
+- [duq](https://github.com/duq-ecosystem/duq): self-hosted personal AI assistant. Go, PostgreSQL, NATS JetStream.
+- [vault-sync](https://github.com/Danny-sth/vault-sync): end-to-end encrypted sync of an Obsidian vault. Java 21, Spring Boot, TypeScript.
+
+## Highlights
+
+- Tech lead of a team of six backend engineers on a Moscow Exchange (MOEX) project.
+- Production services at 10K+ RPS and 1M+ events a day, in products with 108M+ clients.
+- OAuth 2.0 server on Spring WebFlux and Keycloak: 100K requests a day, responses under 15 ms.
+- Integration of banking services with a blockchain for digital financial assets: Kotlin, gRPC, SAGA.
+- Author of UniMock, a mocking tool for load testing over HTTP, SOAP, gRPC, WebSocket and five message brokers.
+- Led a migration to Spring Boot at Gazprombank, hired and mentored developers.
 
 ## Experience
 
-- 2026 – now. Innotech (T1 Group), Moscow Exchange (MOEX) project — tech lead of a team of six backend engineers.
-- 2023 – 2026. IRLIX — Java/Kotlin backend developer. Integration of banking services with a blockchain for digital financial assets, an OAuth 2.0 server, insurance microservices.
-- 2021 – 2022. Gazprombank — Java backend developer, tech lead. A mocking tool for load testing, migration to Spring Boot.
-- 2020 – 2021. Sberbank — Java backend developer. Logistics tracking API, full-text search.
-- 2019 – 2020. Care Mentor AI — QA automation engineer.
+- 2026 - now. Innotech (T1 Group), Moscow Exchange (MOEX) project. Tech lead.
+- 2023 - 2026. IRLIX. Java/Kotlin backend developer: digital financial assets on a blockchain, OAuth 2.0 server, insurance microservices on Camunda, 1M+ Kafka events a day.
+- 2021 - 2022. Gazprombank. Java backend developer, tech lead: UniMock, migration to Spring Boot at 10K RPS.
+- 2020 - 2021. Sberbank. Java backend developer: real-time logistics tracking API on Kafka and MongoDB, 1M+ events a day, full-text search on Lucene.
+- 2019 - 2020. Care Mentor AI. QA automation engineer.
 
 ## Stack
 
@@ -22,6 +31,7 @@ Backend engineer, tech lead. Java, Kotlin, Go.
 - Messaging: Kafka, NATS JetStream, RabbitMQ.
 - Data: PostgreSQL, MongoDB, Redis, Elasticsearch.
 - Platform: Kubernetes, Docker, GitHub Actions, GitLab CI.
+- AI agents: MCP, Claude Code, Claude Agent SDK, RAG, spec-driven development.
 
 ## Contact
 
