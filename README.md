@@ -4,9 +4,9 @@ Tech lead, backend engineer. Java, Kotlin, Go. 7+ years in banks, an exchange an
 
 ## Projects
 
-- [duq](https://github.com/duq-ecosystem/duq): self-hosted personal AI assistant. Go, PostgreSQL, NATS JetStream.
-- [Cipher Sync](https://github.com/Danny-sth/vault-sync): Obsidian plugin and server, end-to-end encrypted sync of an Obsidian vault. Java 21, Spring Boot, TypeScript.
-- [Icon Atlas](https://github.com/Danny-sth/icon-atlas): Obsidian plugin in the official community directory, icons for files, folders, tags and properties from twelve bundled packs; automatic by folder name and file type, rules, icons in links and note titles. TypeScript.
+- [Duq](https://github.com/duq-ecosystem/duq): self-hosted personal AI assistant — Telegram & Mini App, live full-duplex device voice, MCP connectors, and pluggable model engines (`claude`, `antigravity`, `native`). Go, PostgreSQL, gRPC, ConnectRPC, Preact, Python/ONNX.
+- [Cipher Sync](https://github.com/Danny-sth/cipher-sync): Obsidian plugin in the official community directory, zero-knowledge sync server, and MCP server (`cipher-sync-mcp`) giving AI agents access to an end-to-end encrypted Obsidian vault (content and file names) even with Obsidian closed. Java 21, Spring Boot, TypeScript.
+- [Icon Atlas](https://github.com/Danny-sth/icon-atlas): Obsidian plugin in the official community directory — 20,000+ bundled icons across twelve packs for folders, files, tags, properties, and links; automatic by folder name and file type, rules, and AI agent commands/properties. TypeScript.
 
 ## Highlights
 
@@ -28,11 +28,11 @@ Tech lead, backend engineer. Java, Kotlin, Go. 7+ years in banks, an exchange an
 ## Stack
 
 - Languages: Java, Kotlin, Go, TypeScript, Python.
-- Backend: Spring Boot, WebFlux, gRPC, Protobuf, Camunda.
+- Backend: Spring Boot, WebFlux, gRPC, ConnectRPC, Protobuf, Camunda.
 - Messaging: Kafka, NATS JetStream, RabbitMQ.
-- Data: PostgreSQL, MongoDB, Redis, Elasticsearch.
+- Data: PostgreSQL, SQLite, MongoDB, Redis, Elasticsearch.
 - Platform: Kubernetes, Docker, GitHub Actions, GitLab CI.
-- AI agents: MCP, Claude Code, Claude Agent SDK, RAG, spec-driven development.
+- AI agents: MCP, ACP, Claude Code, Antigravity, OpenSpec (spec-driven development), ONNX speech pipelines, RAG.
 
 ## About
 
