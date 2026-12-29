@@ -5,6 +5,7 @@ Tech lead, backend engineer. Java, Kotlin, Go. 7+ years in banks, an exchange an
 ## Projects
 
 - [Duq](https://github.com/duq-ecosystem/duq): self-hosted personal AI assistant — Telegram & Mini App, live full-duplex device voice, MCP connectors, and pluggable model engines (`claude`, `antigravity`, `native`). Go, PostgreSQL, gRPC, ConnectRPC, Preact, Python/ONNX.
+- [CUA](https://github.com/duq-ecosystem/cua): pure-Go (`CGO_ENABLED=0`) browser and desktop computer-use library and MCP server (`cua-mcp`) for AI agents — pruned accessibility trees (`@e1..@eN`), Set-of-Marks vision overlays, local action batching, and human-takeover hooks across Chromium CDP, Linux X11/Wayland/AT-SPI2, and Windows UIAutomation. Go.
 - [Cipher Sync](https://github.com/Danny-sth/cipher-sync): Obsidian plugin in the official community directory, zero-knowledge sync server, and MCP server (`cipher-sync-mcp`) giving AI agents access to an end-to-end encrypted Obsidian vault (content and file names) even with Obsidian closed. Java 21, Spring Boot, TypeScript.
 - [Icon Atlas](https://github.com/Danny-sth/icon-atlas): Obsidian plugin in the official community directory — 20,000+ bundled icons across twelve packs for folders, files, tags, properties, and links; automatic by folder name and file type, rules, and AI agent commands/properties. TypeScript.
 
